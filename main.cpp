@@ -6,12 +6,7 @@
 #include<stdio.h>
 #define PI 3.1416
 
-///==================================================///
-///         Author@Shamim Hasan                       ///
-///         Id: 151-15-4965                          ///
-///         BSc In CSE                               ///
-///         Daffodil International University        ///
-///==================================================///
+
 
 GLint i, j, k;
 GLfloat sun_spin=0, sun_x=0, sun_y=0;
